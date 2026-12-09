@@ -121,9 +121,9 @@ GitHub Pages publishes the RLE Consulting page from the `docs/` folder:
 - Privacy: https://rellefsen.github.io/saturday-cleaning/privacy.html
 - Terms: https://rellefsen.github.io/saturday-cleaning/terms.html
 
-For the toll-free opt-in proof, choose the web form. People do not text a keyword. Put the text opt-in URL in the proof field. The program is Meadowcrest Ward Reminders for activities a person signs up for. Saturday cleaning is the first activity. Each later signup form names its own activity. STOP applies to the whole reminder program.
+For the toll-free opt-in proof, choose the web form. People do not text a keyword. Put the text opt-in URL in the proof field. Do not upload a cropped screenshot in its place. The program is Meadowcrest Ward Reminders for activities a person signs up for. Saturday cleaning is the first activity. Each later signup form names its own activity. STOP applies to the whole reminder program.
 
-Use that site address on the toll-free registration. The page names RLE Consulting, describes Meadowcrest Ward Reminders, and links to the privacy policy and terms. It does not list the texting number as a phone number to call.
+Use that site address on the toll-free registration. The legal business name stays RLE Consulting. The DBA is Meadowcrest Ward Reminders, and that is the name on the opt-in form. The page also says RLE Consulting does business as Meadowcrest Ward Reminders. The form shows the phone number field, an unchecked agreement box, the message disclosures, the Terms of Service and Privacy Policy links, and the Sign up button. The texting number is labeled as the number texts come from, and the page says not to call it.
 
 Email for `rleconsulting.com` can stay on Namecheap. To serve this same page at `rleconsulting.com` later, leave the Namecheap `MX` records on `mx1.privateemail.com` and `mx2.privateemail.com`, and point only the website records at GitHub Pages. GitHub’s current addresses are listed in [Managing a custom domain for your GitHub Pages site](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site).
 
