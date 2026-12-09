@@ -84,6 +84,120 @@ ul { padding-inline-start: 1.25rem; }
   white-space: pre-wrap;
 }
 
+.opt-in-example {
+  background: #fff;
+  color: #1a1a1a;
+  border: 2px solid #1a1a1a;
+  border-radius: 4px;
+  padding: 1.25rem;
+  margin: 1rem 0 1.25rem;
+}
+
+.opt-in-example .logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0 0 0.75rem;
+}
+
+.opt-in-example h2 {
+  font-size: 1.35rem;
+  margin: 0 0 0.5rem;
+}
+
+.opt-in-example p,
+.opt-in-example label,
+.opt-in-example legend {
+  color: #1a1a1a;
+  font-size: 1rem;
+}
+
+.opt-in-example .field {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.25rem;
+  margin-block-end: 1.25rem;
+}
+
+.opt-in-example label,
+.opt-in-example legend {
+  font-weight: 650;
+}
+
+.opt-in-example fieldset {
+  border: 1px solid #1a1a1a;
+  border-radius: 4px;
+  margin: 0 0 1.25rem;
+  padding: 0.5rem 0.75rem 0.75rem;
+}
+
+.opt-in-example .choice {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  min-height: 2.25rem;
+  margin: 0 0 0.15rem;
+}
+
+.opt-in-example .choice input {
+  width: 1.25rem;
+  height: 1.25rem;
+  margin-top: 0.2rem;
+  accent-color: #0b57d0;
+}
+
+.opt-in-example input[type="tel"] {
+  font: inherit;
+  font-size: 1rem;
+  min-height: 48px;
+  width: 100%;
+  padding: 0.65rem 0.75rem;
+  border: 1px solid #1a1a1a;
+  border-radius: 4px;
+  background: #fff;
+  color: #1a1a1a;
+}
+
+.opt-in-example input:focus-visible,
+.opt-in-example button:focus-visible {
+  outline: 3px solid #0b57d0;
+  outline-offset: 2px;
+}
+
+.opt-in-example .disclosure {
+  margin: 0.25rem 0 0.75rem;
+  max-width: 38rem;
+}
+
+.opt-in-example a {
+  color: #0b57d0;
+}
+
+.opt-in-example .legal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.25rem;
+  margin: 0 0 1rem;
+}
+
+.opt-in-example .legal a {
+  white-space: nowrap;
+}
+
+.opt-in-example button {
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 650;
+  min-height: 48px;
+  border: 0;
+  border-radius: 4px;
+  padding: 0.75rem 1.25rem;
+  background: #0b57d0;
+  color: #fff;
+  cursor: pointer;
+}
+
 footer {
   color: var(--muted);
   border-top: 1px solid var(--border);

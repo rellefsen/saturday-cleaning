@@ -62,7 +62,31 @@
 
     p { margin: 0 0 1rem; }
 
+    .brand {
+      font-size: 1.25rem;
+      font-weight: 700;
+      line-height: 1.2;
+      margin: 0 0 0.35rem;
+    }
+
     .lede { color: var(--muted); }
+
+    .disclosure {
+      color: var(--text);
+      font-size: 1rem;
+      margin: 0.25rem 0 0.5rem;
+    }
+
+    .legal {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.25rem;
+      margin: 0;
+    }
+
+    .legal a {
+      white-space: nowrap;
+    }
 
     .field {
       display: flex;
@@ -192,6 +216,8 @@
 </head>
 <body>
   <main>
+    <p class="brand">Meadowcrest Ward Reminders</p>
+    <p>RLE Consulting, doing business as Meadowcrest Ward Reminders.</p>
     <h1 id="title">Saturday cleaning</h1>
     <p class="lede">Saturday morning cleaning. Supplies are at the building. Four families can sign up for each Saturday. A reminder goes out on Friday.</p>
     <p id="signup-help">Need help signing up? Contact the cleaning coordinator. Their contact information is in the LDS Tools app.</p>
@@ -255,7 +281,7 @@
       </div>
 
       <div class="field" id="phone-field" hidden>
-        <label for="phone">Phone</label>
+        <label for="phone">Phone number</label>
         <span id="phone-hint" class="hint">Include the area code, such as 801-555-0100.</span>
         <input id="phone" name="phone" type="tel" maxlength="20" autocomplete="tel" inputmode="tel" pattern="\+?[0-9 .()\-]{10,20}" enterkeyhint="next" aria-describedby="phone-hint" data-error="phone-error">
         <div id="phone-error" class="error-msg">Error: Enter a phone number with an area code, such as 801-555-0100.</div>
@@ -264,9 +290,10 @@
       <div class="field" id="text-consent-field" hidden>
         <div class="choice">
           <input id="text-consent" name="textConsent" type="checkbox" value="yes" aria-describedby="text-consent-hint" data-error="text-consent-error">
-          <label for="text-consent">I agree to receive Meadowcrest Ward Reminders texts at this phone number from (855) 529-5728.</label>
+          <label for="text-consent">I agree to receive recurring text messages from Meadowcrest Ward Reminders at this phone number.</label>
         </div>
-        <p id="text-consent-hint" class="hint">Meadowcrest Ward Reminders: one reminder text on the Friday before each Saturday you sign up for. Message and data rates may apply. Reply HELP for help or STOP to opt out. For help, contact Brother Ellefsen. His contact information is in the LDS Tools app. Do not call (855) 529-5728. <a href="https://rellefsen.github.io/saturday-cleaning/terms.html" target="_blank" rel="noopener noreferrer">Terms</a>. <a href="https://rellefsen.github.io/saturday-cleaning/privacy.html" target="_blank" rel="noopener noreferrer">Privacy</a>.</p>
+        <p id="text-consent-hint" class="disclosure">RLE Consulting, doing business as Meadowcrest Ward Reminders, sends these texts. You will get about one reminder text on the Friday before each Saturday you sign up for. Message and data rates may apply. Reply HELP for help or STOP to opt out. For help, contact Brother Ellefsen. His contact information is in the LDS Tools app. Texts come from (855) 529-5728. Do not call that number.</p>
+        <p class="legal"><a href="https://rellefsen.github.io/saturday-cleaning/terms.html" target="_blank" rel="noopener noreferrer">Terms of Service</a> <a href="https://rellefsen.github.io/saturday-cleaning/privacy.html" target="_blank" rel="noopener noreferrer">Privacy Policy</a></p>
         <div id="text-consent-error" class="error-msg">Error: Confirm that you agree to receive the text reminders.</div>
       </div>
 
