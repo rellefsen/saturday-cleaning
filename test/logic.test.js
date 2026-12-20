@@ -192,4 +192,8 @@ test('low-signup copy states the count without a church name', () => {
     contactName: 'Anita Patel',
     saturdayLabel: 'Saturday, November 21, 2026',
   }), /Supplies are at the building/);
+  assert.equal(logic.smsBody({
+    familyName: 'Patel',
+    saturdayLabel: 'Nov 21',
+  }), 'Meadowcrest Ward Reminders: Reminder: Patel is signed up for Saturday morning cleaning on Nov 21. Supplies are at the building. Reply STOP to opt out. Reply HELP for help.');
 });

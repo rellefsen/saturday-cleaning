@@ -375,7 +375,7 @@ function reminderBody(details) {
 }
 
 function smsBody(details) {
-  return 'Reminder: ' + details.familyName + ' is signed up for Saturday morning cleaning on ' + details.saturdayLabel + '. Reply to the coordinator to cancel.';
+  return 'Meadowcrest Ward Reminders: Reminder: ' + details.familyName + ' is signed up for Saturday morning cleaning on ' + details.saturdayLabel + '. Supplies are at the building. Reply STOP to opt out. Reply HELP for help.';
 }
 
 function reminderChannels(remindBy) {
